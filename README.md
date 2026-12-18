@@ -1,6 +1,7 @@
 # 2D Memory Card Matching Game
 
 A simple 2D memory card matching game developed using Unity. The objective is to find all matching pairs of cards by flipping two cards at a time.
+A 2D memory card matching game developed using Unity and C#.
 
 ##  Gameplay
 
