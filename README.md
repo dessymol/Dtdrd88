@@ -2,7 +2,7 @@
 
 A simple 2D memory card matching game developed using Unity. The objective is to find all matching pairs of cards by flipping two cards at a time.
 
-## 🎮 Gameplay
+##  Gameplay
 
 The game contains six cards with three matching pairs.
 
@@ -15,7 +15,7 @@ The game contains six cards with three matching pairs.
    - Both cards flip back to their original position.
 5. Continue finding matching pairs until all cards are matched and the game is completed.
 
-## ✨ Features
+##  Features
 
 - Interactive 2D card-flipping gameplay.
 - Matching pair detection.
@@ -24,16 +24,16 @@ The game contains six cards with three matching pairs.
 - Incorrect selections automatically flip back.
 - Game completion when all matching pairs are found.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - Game Engine: Unity
 - Programming Language: C#
 
-## 📂 Project
+##  Project
 
 The Unity project files are available in this repository.
 
-## 🚀 How to Run
+##  How to Run
 
 1. Clone or download this repository.
 2. Open Unity Hub.
@@ -42,7 +42,7 @@ The Unity project files are available in this repository.
 5. Open the main game scene.
 6. Press the Play button to start playing.
 
-## 🎯 Learning Outcomes
+##  Learning Outcomes
 
 Through this project, I gained practical experience in:
 
@@ -52,7 +52,7 @@ Through this project, I gained practical experience in:
 - Score management.
 - Game state and completion logic.
 
-## 👩‍💻 Developer
+##  Developer
 
 **Dessymol Dixon**
 
